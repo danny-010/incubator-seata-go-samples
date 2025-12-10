@@ -40,7 +40,7 @@ func main() {
 	// sample: insert on update
 	sampleInsertOnUpdate(ctx)
 
-	// sample: select for udpate
+	// sample: select for update
 	sampleSelectForUpdate(ctx)
 
 	// updateData
